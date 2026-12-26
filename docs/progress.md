@@ -6,3 +6,8 @@ End every session with three lines: Done / Next / Stuck on.
 Done: domain model, payment states, transfer flow events and APIs
 Next: step 2, repo and Docker Compose
 Stuck on: invariants, crafting edge cases in unknown territory
+
+## Step 2: repo and Docker Compose (27 Dec 2026)
+Done: Created monorepo git
+Next: Docker part
+Stuck on: Nothing
