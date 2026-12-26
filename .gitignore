@@ -1,0 +1,15 @@
+# Secrets: the real .env never goes to Git
+.env
+
+# Build output
+target/
+
+# IntelliJ / VS Code
+.idea/
+*.iml
+.vscode/
+
+# OS and logs
+.DS_Store
+Thumbs.db
+*.log
