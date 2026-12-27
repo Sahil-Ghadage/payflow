@@ -11,3 +11,11 @@ Trade-off:
 What broke:
 Interview line:
 -->
+
+## Docker Compose setup
+Problem: Multiple services need multiple commands to run.
+Solution: Docker Compose
+Why: Docker Compose solves that problem, and one command is enough to bring the whole infra up.
+Trade-off: Compose works on my machine only, which is a single point of failure.
+What broke: All data loss is possible in some cases, like down -v.
+Interview line: I used docker compose up to start Postgres, Kafka, Redis and Kafka UI in a single command rather than 1 command per service.
