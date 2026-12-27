@@ -11,3 +11,8 @@ Stuck on: invariants, crafting edge cases in unknown territory
 Done: Created monorepo git
 Next: Docker part
 Stuck on: Nothing
+
+## Step 2: Docker Compose (27 Dec 2026)
+Done: Setting up docker compose
+Next: Common
+Stuck on: Nothing but rather writing stories
