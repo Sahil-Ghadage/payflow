@@ -13,4 +13,13 @@
     <!-- Shared library, not an app. Keep it small: a change here rebuilds every service. -->
     <artifactId>common</artifactId>
     <name>common</name>
+
+    <dependencies>
+        <!-- No version here: the Spring Boot parent already picks a tested one -->
+        <dependency>
+            <groupId>org.junit.jupiter</groupId>
+            <artifactId>junit-jupiter</artifactId>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
 </project>
